@@ -1,0 +1,43 @@
+# Unity Client files
+Client/[Ll]ibrary/
+Client/[Tt]emp/
+Client/[Oo]bj/
+Client/[Bb]uild/
+Client/[Bb]uilds/
+Client/[Ll]ogs/
+Client/[Uu]ser[Ss]ettings/
+Client/[Mm]emoryCaptures/
+Client/[Rr]ecordings/
+Client/.vs/
+Client/.gradle/
+Client/*.csproj
+Client/*.sln
+Client/*.log
+
+# Node.js Server files
+Server/node_modules/
+Server/.env
+Server/npm-debug.log*
+Server/yarn-debug.log*
+Server/yarn-error.log*
+Server/lerna-debug.log*
+Server/.pnpm-debug.log*
+Server/dist/
+Server/build/
+Server/lib/
+Server/*.tsbuildinfo
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
